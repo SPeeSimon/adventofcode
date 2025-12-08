@@ -1,6 +1,12 @@
 use std::collections::HashMap;
 
 
+const OFFSETS: [(isize, isize); 8] = [
+    (-1,-1), (-1,0), (-1,1),
+    ( 0,-1),          ( 0, 1),
+    ( 1,-1), ( 1,0),  ( 1, 1),
+];
+
 
 fn count_accessible_papers(input: &str) -> usize {
     let paper_positions: Vec<(usize, usize)> = input.lines().enumerate()
@@ -20,16 +26,11 @@ fn count_accessible_papers(input: &str) -> usize {
             if !paper_positions.contains(&(x, y)) {
                 continue;
             }
-            for dy in -1..=1 {
-                for dx in -1..=1 {
-                    if dy == 0 && dx == 0 {
-                        continue;
-                    }
-                    let ny = y as isize + dy;
-                    let nx = x as isize + dx;
-                    if paper_positions.contains(&(nx as usize, ny as usize)) {
-                        count += 1;
-                    }
+            for &(dx, dy) in &OFFSETS {
+                let ny = y as isize + dy;
+                let nx = x as isize + dx;
+                if paper_positions.contains(&(nx as usize, ny as usize)) {
+                    count += 1;
                 }
             }
     
@@ -58,16 +59,11 @@ fn count_accessible_papers_with_removal(input: &str) -> usize {
 
     let keys = paper_positions.keys().cloned().collect::<Vec<(usize, usize)>>();
     paper_positions.iter_mut().for_each(|(k, v)| {
-            for dy in -1..=1 {
-                for dx in -1..=1 {
-                    if dy == 0 && dx == 0 {
-                        continue;
-                    }
-                    let nx = k.0 as isize + dx;
-                    let ny = k.1 as isize + dy;
-                    if keys.contains(&(nx as usize, ny as usize)) {
-                        *v += 1;
-                    }
+            for &(dx, dy) in &OFFSETS {
+                let nx = k.0 as isize + dx;
+                let ny = k.1 as isize + dy;
+                if keys.contains(&(nx as usize, ny as usize)) {
+                    *v += 1;
                 }
             }
     });
