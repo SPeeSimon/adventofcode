@@ -120,15 +120,15 @@ This repository is my result for the [Advent of Code](https://adventofcode.com/)
 
 | Challenge                                                              | part 1 | part 2 |
 |------------------------------------------------------------------------|--------|--------|
-| [Day 1: Dusty Shed](https://adventofcode.com/2026/day/1)               | x      | x      |
-| [Day 2: Gift Shop](https://adventofcode.com/2026/day/2)                | x      | x      |
-| [Day 3: Lobby](https://adventofcode.com/2026/day/3)                    | x      | x      |
-| [Day 4: Printing Department](https://adventofcode.com/2026/day/4)      | x      | x      |
-| [Day 5: Cafeteria](https://adventofcode.com/2026/day/5)                | x      | x      |
-| [Day 6: Trash Compactor](https://adventofcode.com/2026/day/6)          | x      | x      |
-| [Day 7: Laboratories](https://adventofcode.com/2026/day/7)             | x      | x      |
-| [Day 8: Playground](https://adventofcode.com/2026/day/8)               | x      | x      |
-| [Day 9: Movie Theater](https://adventofcode.com/2026/day/9)            | x      | x      |
-| [Day 10: Factory](https://adventofcode.com/2026/day/10)                | x      | x      |
-| [Day 11](https://adventofcode.com/2026/day/11)                         | x      | x      |
-| [Day 12](https://adventofcode.com/2026/day/12)                         | x      | x      |
+| [Day 1: Dusty Shed](https://adventofcode.com/2026/day/1)               | ✓      | ✓      |
+| [Day 2: Fulminating Farmland](https://adventofcode.com/2026/day/2)     | ✓      | ✓      |
+| [Day 3: ](https://adventofcode.com/2026/day/3)                         | x      | x      |
+| [Day 4: ](https://adventofcode.com/2026/day/4)                         | x      | x      |
+| [Day 5: ](https://adventofcode.com/2026/day/5)                         | x      | x      |
+| [Day 6: ](https://adventofcode.com/2026/day/6)                         | x      | x      |
+| [Day 7: ](https://adventofcode.com/2026/day/7)                         | x      | x      |
+| [Day 8: ](https://adventofcode.com/2026/day/8)                         | x      | x      |
+| [Day 9: ](https://adventofcode.com/2026/day/9)                         | x      | x      |
+| [Day 10: ](https://adventofcode.com/2026/day/10)                       | x      | x      |
+| [Day 11: ](https://adventofcode.com/2026/day/11)                       | x      | x      |
+| [Day 12: ](https://adventofcode.com/2026/day/12)                       | x      | x      |
