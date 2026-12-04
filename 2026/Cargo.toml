@@ -7,3 +7,4 @@ edition = "2021"
 
 [dependencies]
 geo = "0.30.0"
+itertools = "0.10.5"
