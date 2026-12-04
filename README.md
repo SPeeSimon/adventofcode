@@ -122,7 +122,7 @@ This repository is my result for the [Advent of Code](https://adventofcode.com/)
 |------------------------------------------------------------------------|--------|--------|
 | [Day 1: Dusty Shed](https://adventofcode.com/2026/day/1)               | ✓      | ✓      |
 | [Day 2: Fulminating Farmland](https://adventofcode.com/2026/day/2)     | ✓      | ✓      |
-| [Day 3: ](https://adventofcode.com/2026/day/3)                         | x      | x      |
+| [Day 3: Foggy Forest](https://adventofcode.com/2026/day/3)             | x      | x      |
 | [Day 4: ](https://adventofcode.com/2026/day/4)                         | x      | x      |
 | [Day 5: ](https://adventofcode.com/2026/day/5)                         | x      | x      |
 | [Day 6: ](https://adventofcode.com/2026/day/6)                         | x      | x      |
